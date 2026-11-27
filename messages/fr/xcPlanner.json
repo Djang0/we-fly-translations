@@ -232,8 +232,7 @@
   },
   "map": {
     "waypointN": "Waypoint {n}",
-    "removeWaypoint": "Retirer le waypoint",
-    "airspaceNotAlongFlight": "Cet espace aérien n’est pas sur ton parcours. Seuls les espaces aériens proches de ta ligne prévue peuvent être sélectionnés."
+    "removeWaypoint": "Retirer le waypoint"
   },
   "scoreKinds": {
     "free": "Distance libre",

@@ -363,9 +363,8 @@
       "ariaLive": "Compass: site sector {bearing}, {start} to {end} degrees, live wind from {compass} {degrees} degrees"
     },
     "notes": {
-      "regionLabel": "Site rules and notes",
+      "regionLabel": "Site safety warnings",
       "beforeYouFly": "Before you fly here",
-      "siteInformation": "Site information",
       "source": "Community notes from <psLink>paraglidingspots.com</psLink>",
       "suggestCorrection": "Suggest a correction"
     },

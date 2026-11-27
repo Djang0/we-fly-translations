@@ -351,9 +351,8 @@
       "ariaLive": "Kompas: windvenster {bearing}, {start} tot {end} graden, live wind uit {compass} {degrees} graden"
     },
     "notes": {
-      "regionLabel": "Regels en notities van het vlieggebied",
+      "regionLabel": "Veiligheidswaarschuwingen voor het vlieggebied",
       "beforeYouFly": "Voordat je hier vliegt",
-      "siteInformation": "Info over het vlieggebied",
       "source": "Community-notities van <psLink>paraglidingspots.com</psLink>",
       "suggestCorrection": "Stel een correctie voor"
     },

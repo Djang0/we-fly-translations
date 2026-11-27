@@ -351,9 +351,8 @@
       "ariaLive": "Bussola: settore del sito {bearing}, da {start} a {end} gradi, vento live da {compass} {degrees} gradi"
     },
     "notes": {
-      "regionLabel": "Regole e note del sito",
+      "regionLabel": "Avvisi di sicurezza del sito",
       "beforeYouFly": "Prima di volare qui",
-      "siteInformation": "Info sul sito",
       "source": "Note della community da <psLink>paraglidingspots.com</psLink>",
       "suggestCorrection": "Suggerisci una correzione"
     },

@@ -1,10 +1,11 @@
 {
   "sidebar": {
-    "alongHeading": "Along your flight ({count})",
-    "alongIntro": "Controlled and restricted airspace within ~10 km of your planned line. Select the ones to carry into your briefing, or click any zone on the map, whatever its class. The info button shows everything known about a zone before you pick it.",
-    "scanning": "Scanning the airspace along your flight…",
+    "inViewHeading": "On the map ({count})",
+    "inViewIntro": "Controlled and restricted airspace in the part of the map you are looking at, the ones your line crosses first. Pan or zoom to list others, hover a zone to see it on the map, and add the ones you want to your briefing's OpenAir file. You can also click any zone on the map, whatever its class. The info button shows everything known about a zone.",
+    "inViewScanning": "Scanning the airspace on the map…",
+    "inViewTooLarge": "Zoom in to list the airspaces on the map.",
     "loadFailed": "The airspace data could not be loaded. Try again in a moment.",
-    "noneFound": "No controlled or restricted airspace found along your flight. You can still draw your own zones below.",
+    "inViewNone": "No controlled or restricted airspace in this part of the map. Pan or zoom out, or draw your own zones below.",
     "selectionHeading": "Your selection ({count})",
     "clearAll": "Clear all",
     "selectionEmpty": "Nothing selected yet. Your briefing's OpenAir file will contain whatever you pick here (plus the NOTAMs from the next step).",
@@ -18,7 +19,7 @@
       "cylinder": "Cylinder"
     },
     "hints": {
-      "select": "Click the map to list the airspaces at that point. Only airspaces along your flight can be selected.",
+      "select": "Click the map to list the airspaces at that point, then select any of them, on your flight or not.",
       "polygonFirst": "Click the map to place the first point.",
       "polygonMore": "{count, plural, one {# point} other {# points}}: double-click (or use Finish) to close the polygon.",
       "rectangleFirst": "Click the map to place the first corner.",
@@ -33,8 +34,9 @@
     "showAirspaces": "Show airspaces on the map",
     "sourceHint": "Selection uses whatever the map shows: openAIP airspaces by default, or your OpenAir file when one is loaded.",
     "row": {
-      "selected": "Selected",
-      "select": "Select",
+      "inOpenAir": "✓ OpenAir",
+      "addToOpenAir": "+ OpenAir",
+      "onYourLine": "On your line",
       "viewDetailsAria": "View details for {name}",
       "viewDetailsTitle": "View airspace details",
       "editAria": "Edit {name}",

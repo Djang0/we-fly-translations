@@ -1,10 +1,6 @@
 {
   "sidebar": {
-    "alongHeading": "Entlang deines Flugs ({count})",
-    "alongIntro": "Kontrollierter und beschränkter Luftraum im Umkreis von ~10 km um deine geplante Linie. Wähl die Lufträume aus, die ins Briefing sollen, oder klick auf der Karte auf eine beliebige Zone, egal welcher Klasse. Der Info-Button zeigt alles, was über eine Zone bekannt ist, bevor du sie auswählst.",
-    "scanning": "Luftraum entlang deines Flugs wird geprüft…",
     "loadFailed": "Die Luftraumdaten konnten nicht geladen werden. Versuch es gleich noch einmal.",
-    "noneFound": "Entlang deines Flugs wurde kein kontrollierter oder beschränkter Luftraum gefunden. Unten kannst du trotzdem eigene Zonen zeichnen.",
     "selectionHeading": "Deine Auswahl ({count})",
     "clearAll": "Alle entfernen",
     "selectionEmpty": "Noch nichts ausgewählt. Die OpenAir-Datei deines Briefings enthält alles, was du hier auswählst (plus die NOTAMs aus dem nächsten Schritt).",
@@ -33,8 +29,6 @@
     "showAirspaces": "Lufträume auf der Karte zeigen",
     "sourceHint": "Die Auswahl nutzt, was die Karte zeigt: standardmäßig die Lufträume von openAIP, oder deine OpenAir-Datei, wenn eine geladen ist.",
     "row": {
-      "selected": "Ausgewählt",
-      "select": "Auswählen",
       "viewDetailsAria": "Details zu {name} ansehen",
       "viewDetailsTitle": "Luftraumdetails ansehen",
       "editAria": "{name} bearbeiten",

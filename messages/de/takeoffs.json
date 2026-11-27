@@ -351,9 +351,8 @@
       "ariaLive": "Kompass: Startplatz-Sektor {bearing}, {start} bis {end} Grad, Live-Wind aus {compass} {degrees} Grad"
     },
     "notes": {
-      "regionLabel": "Regeln und Hinweise zum Fluggebiet",
+      "regionLabel": "Sicherheitshinweise zum Fluggebiet",
       "beforeYouFly": "Bevor du hier fliegst",
-      "siteInformation": "Infos zum Fluggebiet",
       "source": "Community-Hinweise von <psLink>paraglidingspots.com</psLink>",
       "suggestCorrection": "Korrektur vorschlagen"
     },

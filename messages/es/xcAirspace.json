@@ -1,10 +1,6 @@
 {
   "sidebar": {
-    "alongHeading": "A lo largo de tu vuelo ({count})",
-    "alongIntro": "Espacio aéreo controlado y restringido a menos de ~10 km de tu línea prevista. Selecciona los que quieras llevar al briefing, o haz clic en cualquier zona del mapa, sea cual sea su clase. El botón de información muestra todo lo que se sabe de una zona antes de elegirla.",
-    "scanning": "Analizando el espacio aéreo a lo largo de tu vuelo…",
     "loadFailed": "No se pudieron cargar los datos de espacio aéreo. Inténtalo de nuevo en un momento.",
-    "noneFound": "No hay espacio aéreo controlado ni restringido a lo largo de tu vuelo. Aun así puedes dibujar tus propias zonas abajo.",
     "selectionHeading": "Tu selección ({count})",
     "clearAll": "Borrar todo",
     "selectionEmpty": "Aún no has seleccionado nada. El archivo OpenAir de tu briefing contendrá lo que elijas aquí (más los NOTAM del paso siguiente).",
@@ -33,8 +29,6 @@
     "showAirspaces": "Mostrar los espacios aéreos en el mapa",
     "sourceHint": "La selección usa lo que muestra el mapa: los espacios aéreos de openAIP por defecto, o tu archivo OpenAir si has cargado uno.",
     "row": {
-      "selected": "Seleccionado",
-      "select": "Seleccionar",
       "viewDetailsAria": "Ver los detalles de {name}",
       "viewDetailsTitle": "Ver los detalles del espacio aéreo",
       "editAria": "Editar {name}",

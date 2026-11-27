@@ -1,10 +1,6 @@
 {
   "sidebar": {
-    "alongHeading": "Langs je vlucht ({count})",
-    "alongIntro": "Gecontroleerd en beperkt luchtruim binnen ~10 km van je geplande lijn. Selecteer de zones die mee moeten in je briefing, of klik op een zone op de kaart, welke klasse ze ook heeft. De infoknop toont alles wat over een zone bekend is voor je ze kiest.",
-    "scanning": "Luchtruim langs je vlucht scannen…",
     "loadFailed": "De luchtruimgegevens konden niet geladen worden. Probeer het zo meteen opnieuw.",
-    "noneFound": "Geen gecontroleerd of beperkt luchtruim gevonden langs je vlucht. Je kunt hieronder nog altijd je eigen zones tekenen.",
     "selectionHeading": "Je selectie ({count})",
     "clearAll": "Alles wissen",
     "selectionEmpty": "Nog niets geselecteerd. Het OpenAir-bestand van je briefing bevat alles wat je hier kiest (plus de NOTAMs uit de volgende stap).",
@@ -33,8 +29,6 @@
     "showAirspaces": "Luchtruimen op de kaart tonen",
     "sourceHint": "De selectie gebruikt wat de kaart toont: standaard de luchtruimen van openAIP, of je OpenAir-bestand als je er een geladen hebt.",
     "row": {
-      "selected": "Geselecteerd",
-      "select": "Selecteren",
       "viewDetailsAria": "Details van {name} bekijken",
       "viewDetailsTitle": "Details van het luchtruim bekijken",
       "editAria": "{name} bewerken",

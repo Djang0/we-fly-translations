@@ -41,7 +41,7 @@
     },
     "2": {
       "label": "Airspaces",
-      "title": "Pick the airspaces along your flight"
+      "title": "Pick the airspaces for your briefing"
     },
     "3": {
       "label": "NOTAMs",
@@ -232,8 +232,7 @@
   },
   "map": {
     "waypointN": "Waypoint {n}",
-    "removeWaypoint": "Remove waypoint",
-    "airspaceNotAlongFlight": "This airspace is not along your flight. Only airspaces near your planned line can be selected."
+    "removeWaypoint": "Remove waypoint"
   },
   "scoreKinds": {
     "free": "Free distance",

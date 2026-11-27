@@ -351,9 +351,8 @@
       "ariaLive": "Brújula: sector del despegue {bearing}, de {start} a {end} grados, viento en vivo del {compass} {degrees} grados"
     },
     "notes": {
-      "regionLabel": "Normas y notas del despegue",
+      "regionLabel": "Avisos de seguridad de la zona",
       "beforeYouFly": "Antes de volar aquí",
-      "siteInformation": "Información de la zona",
       "source": "Notas de la comunidad de <psLink>paraglidingspots.com</psLink>",
       "suggestCorrection": "Sugerir una corrección"
     },

@@ -232,8 +232,7 @@
   },
   "map": {
     "waypointN": "Wegpunkt {n}",
-    "removeWaypoint": "Wegpunkt entfernen",
-    "airspaceNotAlongFlight": "Dieser Luftraum liegt nicht entlang deines Flugs. Nur Lufträume nahe deiner geplanten Linie können ausgewählt werden."
+    "removeWaypoint": "Wegpunkt entfernen"
   },
   "scoreKinds": {
     "free": "Freie Strecke",

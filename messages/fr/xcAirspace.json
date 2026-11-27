@@ -1,10 +1,6 @@
 {
   "sidebar": {
-    "alongHeading": "Sur ton parcours ({count})",
-    "alongIntro": "Espaces aériens contrôlés et réglementés à moins de 10 km environ de ta ligne prévue. Sélectionne ceux à reprendre dans ton briefing, ou clique sur n’importe quelle zone de la carte, quelle que soit sa classe. Le bouton info montre tout ce qu’on sait d’une zone avant que tu la choisisses.",
-    "scanning": "Analyse des espaces aériens sur ton parcours…",
     "loadFailed": "Impossible de charger les données d’espaces aériens. Réessaie dans un instant.",
-    "noneFound": "Aucun espace aérien contrôlé ou réglementé sur ton parcours. Tu peux quand même tracer tes propres zones ci-dessous.",
     "selectionHeading": "Ta sélection ({count})",
     "clearAll": "Tout effacer",
     "selectionEmpty": "Rien de sélectionné pour l’instant. Le fichier OpenAir de ton briefing contiendra tout ce que tu choisis ici (plus les NOTAM de l’étape suivante).",
@@ -33,8 +29,6 @@
     "showAirspaces": "Afficher les espaces aériens sur la carte",
     "sourceHint": "La sélection utilise ce que montre la carte : les espaces aériens openAIP par défaut, ou ton fichier OpenAir quand tu en as chargé un.",
     "row": {
-      "selected": "Sélectionné",
-      "select": "Sélectionner",
       "viewDetailsAria": "Voir le détail de {name}",
       "viewDetailsTitle": "Voir le détail de l’espace aérien",
       "editAria": "Modifier {name}",

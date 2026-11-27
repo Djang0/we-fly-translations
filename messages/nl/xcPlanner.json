@@ -232,8 +232,7 @@
   },
   "map": {
     "waypointN": "Waypoint {n}",
-    "removeWaypoint": "Waypoint verwijderen",
-    "airspaceNotAlongFlight": "Dit luchtruim ligt niet langs je vlucht. Je kunt alleen luchtruimen dicht bij je geplande lijn selecteren."
+    "removeWaypoint": "Waypoint verwijderen"
   },
   "scoreKinds": {
     "free": "Vrije afstand",

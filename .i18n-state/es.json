@@ -29466,13 +29466,8 @@
       "by": "ai"
     },
     "takeoffs.detail.notes.regionLabel": {
-      "src": "3618a03ac2ade3df",
-      "tr": "ee0730bbd07a24b1",
-      "by": "ai"
-    },
-    "takeoffs.detail.notes.siteInformation": {
-      "src": "ed2d8fa9ab6fe324",
-      "tr": "9ba9d9d4f46b8863",
+      "src": "a17aabe0c14f44e7",
+      "tr": "434c08611acae690",
       "by": "ai"
     },
     "takeoffs.detail.notes.source": {
@@ -35475,16 +35470,6 @@
       "tr": "004c0b529543b607",
       "by": "ai"
     },
-    "xcAirspace.sidebar.alongHeading": {
-      "src": "1e8e521117623db2",
-      "tr": "6316f68199643fe3",
-      "by": "ai"
-    },
-    "xcAirspace.sidebar.alongIntro": {
-      "src": "e07d9c960fcda133",
-      "tr": "e1514c2d8aff64a9",
-      "by": "ai"
-    },
     "xcAirspace.sidebar.cancelDrawing": {
       "src": "d0c99052cdcd9707",
       "tr": "409030f2f76142a8",
@@ -35545,11 +35530,6 @@
       "tr": "eb06d21812a31009",
       "by": "ai"
     },
-    "xcAirspace.sidebar.noneFound": {
-      "src": "c832ed88fba948d8",
-      "tr": "b230e7cc78c8132a",
-      "by": "ai"
-    },
     "xcAirspace.sidebar.row.deselectAria": {
       "src": "c9e1afb75aa46397",
       "tr": "5178e332f47b883a",
@@ -35565,16 +35545,6 @@
       "tr": "43abea8c77b91ea3",
       "by": "ai"
     },
-    "xcAirspace.sidebar.row.select": {
-      "src": "2a78025de6aae5e7",
-      "tr": "4ecba858ccb80bc3",
-      "by": "ai"
-    },
-    "xcAirspace.sidebar.row.selected": {
-      "src": "57fd7a0cf33f2666",
-      "tr": "e404dffc72d87d4f",
-      "by": "ai"
-    },
     "xcAirspace.sidebar.row.viewDetailsAria": {
       "src": "6f45920baac9d183",
       "tr": "af8f28834ab3ce0b",
@@ -35583,11 +35553,6 @@
     "xcAirspace.sidebar.row.viewDetailsTitle": {
       "src": "2e4bfaa6b690e07a",
       "tr": "f5b89a4dabc824b8",
-      "by": "ai"
-    },
-    "xcAirspace.sidebar.scanning": {
-      "src": "e90d6146802e0611",
-      "tr": "c1e9ace224e7d2a7",
       "by": "ai"
     },
     "xcAirspace.sidebar.selectionEmpty": {
@@ -37228,11 +37193,6 @@
     "xcPlanner.liveTraffic.type": {
       "src": "44803922b752a146",
       "tr": "ccfcc71afb8bb8ec",
-      "by": "ai"
-    },
-    "xcPlanner.map.airspaceNotAlongFlight": {
-      "src": "7a7beea60624e6f6",
-      "tr": "e6f34db08d43739d",
       "by": "ai"
     },
     "xcPlanner.map.removeWaypoint": {
