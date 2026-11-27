@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Talks",
+    "description": "Club evenings and presentations where pilots explore their sites with We-Fly: slides, replays and the takeoffs shown on screen.",
+    "ogTitle": "Talks · We-Fly"
+  },
+  "index": {
+    "eyebrow": "Talks",
+    "title": "Talks and club evenings",
+    "subtitle": "Slides, replays and links from the evenings where We-Fly was on the big screen.",
+    "openTalk": "Open the talk page",
+    "empty": "No talks yet."
+  },
+  "talk": {
+    "backToTalks": "All talks",
+    "givenIn": "Given in {language}",
+    "replay": "Replay",
+    "replayComingSoon": "The recording will be online here in a few days.",
+    "replayTitle": "Talk recording",
+    "slides": "Slides",
+    "slidesBody": "The full deck, as shown on the evening. Use the arrow keys to move between slides.",
+    "openSlides": "Open the slides",
+    "takeoffs": "The takeoffs",
+    "takeoffsBody": "Each site page shows its flights, best days, wind window and the XC flights that left from there.",
+    "openSite": "Site page",
+    "videos": "Videos",
+    "watchOnYoutube": "Watch on YouTube",
+    "ctaTitle": "Plan your next cross from these sites",
+    "ctaBody": "Upload your flights, see how each takeoff really works, and plan a route around the airspace before you drive to launch. Free for every pilot.",
+    "ctaRegister": "Create my free logbook",
+    "ctaPlanner": "Try the XC planner",
+    "ctaSignedIn": "Open the XC planner",
+    "links": "Useful links",
+    "download": "Download"
+  },
+  "items": {
+    "larocheAiles": {
+      "title": "The Laroch'ailes sites",
+      "venue": "Club Aéroloisirs",
+      "summary": "Four takeoffs in the Ourthe valley around La Roche-en-Ardenne: Marcourt Est, Marcourt Sud, Maboge and Corimont. Wind windows, airspace and the LFA Golf, record flights, landing fields and the traps to know before you fly there.",
+      "videos": {
+        "corimontTakeoffs": "Corimont: rock'n'roll takeoffs"
+      },
+      "links": {
+        "aip": "AIP Belgium and Luxembourg",
+        "aipSup": "AIP supplements (SUP)",
+        "lfaGolf": "LFA Golf status",
+        "openair": "OpenAir file of the demo"
+      }
+    }
+  }
+}

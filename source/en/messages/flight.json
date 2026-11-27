@@ -63,10 +63,11 @@
       "thermals": "Thermals",
       "comp": "Comp",
       "wind": "Wind",
+    "quality": "Track quality",
       "vectorvario": "Vector vario",
       "heartrate": "Heart rate",
       "weather": "Weather",
-      "sameday": "Same day"
+      "compare": "Compare"
     },
     "stats": {
       "distance": "Distance",
@@ -105,7 +106,8 @@
       "submitting": "Submitting flight to FAI validation service...",
       "passedToast": "Flight validation passed - Your flight has been successfully validated by FAI",
       "failedToast": "Flight validation failed - {message}",
-      "checkDetails": "Please check the validation details"
+      "checkDetails": "Please check the validation details",
+      "unavailableToast": "The FAI validation service did not answer. Your flight is unchanged, try again later."
     },
     "actions": {
       "validate": "Validate flight (FAI)",
@@ -278,8 +280,120 @@
         "channel_switches": "The altitude had to switch between barometer and GPS on {pct} % of fixes.",
         "dropped_fixes": "{pct} % of fixes were impossible (speed, climb or clock) and were dropped.",
         "gps_glitches": "GPS glitches removed more than 5 % of the points before scoring.",
-        "no_barometer": "No barometer: altitude and vario come from GPS, which is noisier."
+        "no_barometer": "No barometer: altitude and vario come from GPS, which is noisier.",
+        "speed_scale": "This log reads {speed} in circles, far faster than a paraglider flies. If this was not a paraglider, that explains it. Otherwise the clock or the positions in the file are probably off, and speed, climb and duration may be wrong.",
+        "speed_scale_no_circles": "This log moves far faster than a paraglider flies for most of its length. If this was not a paraglider flight, that explains it. Otherwise the file is probably off, and its speeds may be wrong.",
+        "unreliable_gps": "The GPS position was unreliable on {pct} % of this log: max speed may be wrong."
       }
+    }
+  },
+  "trackQuality": {
+    "title": "Track quality",
+    "level": {
+      "good": "A clean log: its numbers can be trusted.",
+      "fair": "Some numbers from this log may be off.",
+      "poor": "Low quality log: compare its numbers with care."
+    },
+    "points": "{count, plural, one {# point} other {# points}} in the stored track",
+    "interval": "One fix every {seconds} s",
+    "barometer": "Barometer on board",
+    "noBarometer": "No barometer: altitude from GPS",
+    "notAnalysed": "This flight has not been checked for track quality yet. It will be the next time flights are re-analysed.",
+    "loading": "Loading the track…",
+    "noTrack": "The full track is not available for this flight.",
+    "pct": "{value} %",
+    "seconds": "{value} s",
+    "unknown": "n/a",
+    "timeline": {
+      "title": "Where the log can be trusted",
+      "caption": "The whole flight, left to right. Marked stretches cannot set a maximum.",
+      "laneGps": "GPS position",
+      "laneAltitude": "Altitude",
+      "laneGaps": "Holes in the log",
+      "share": "{value} %",
+      "hint": "Move over the flight to read any moment.",
+      "at": "{time} into the flight",
+      "stateOk": "trusted",
+      "stateGap": "no fixes recorded",
+      "stateGps": "GPS position not trusted",
+      "stateAltitude": "altitude not trusted"
+    },
+    "numbers": {
+      "title": "The log in numbers",
+      "interval": "Logging interval",
+      "longestGap": "Longest gap",
+      "dropped": "Fixes dropped",
+      "switches": "Altitude switches",
+      "gpsUntrusted": "GPS not trusted",
+      "altitudeUntrusted": "Altitude not trusted"
+    },
+    "sensors": {
+      "title": "Two altitude sensors, compared",
+      "caption": "GPS altitude minus barometer, against its usual value. A real climb moves both; a glitch moves one.",
+      "aria": "Difference between GPS altitude and barometer along the flight",
+      "band": "±{value}",
+      "agree": "The two sensors agree all along (largest difference {max}).",
+      "disagree": "The two sensors part by up to {max}: those moments are not counted for climb or sink.",
+      "offset": "GPS usually reads {value} above the barometer, which is normal.",
+      "derived": "In this file the GPS altitude is the barometer plus a constant, so one cannot confirm the other.",
+      "one": "This file has a single altitude source, so there is nothing to compare it with."
+    },
+    "rhythm": {
+      "title": "Logging rhythm",
+      "caption": "Time between two fixes. One second is ideal.",
+      "noClock": "This stored track has no clock, so its rhythm cannot be drawn.",
+      "share": "{value} %",
+      "bucket": {
+        "s1": "1 s",
+        "s2": "2 s",
+        "s3to5": "3 to 5 s",
+        "s6to10": "6 to 10 s",
+        "s11to60": "11 to 60 s",
+        "over60": "over 60 s"
+      }
+    },
+    "airspeed": {
+      "title": "Speed scale check",
+      "caption": "Airspeed in full circles, at sea level. A paraglider cannot circle fast.",
+      "ok": "Within what a paraglider flies: the clock and the positions of this file hold together.",
+      "off": "Faster than a paraglider circles: another aircraft, or a clock or positions that are off.",
+      "none": "Not enough full circles in this flight to check its speed scale."
+    },
+    "peaks": {
+      "title": "From raw peaks to kept values",
+      "caption": "What the file says, and what We-Fly counts.",
+      "speedRaw": "Raw 1 s speed",
+      "speed": "Max speed (5 s)",
+      "speedStraight": "Straight flight",
+      "climbPeak": "1 s climb peak",
+      "climb": "Max climb (5 s)"
+    },
+    "records": {
+      "title": "Community records",
+      "caption": "Can this log set one?",
+      "poor": "Low quality log",
+      "other": "Not recomputed yet, or out of the plausible range",
+      "metric": {
+        "strongestThermal": "Strongest climb",
+        "maxSpeed": "Max speed",
+        "highestAltitude": "Highest altitude",
+        "longestXcDistance": "XC distance and score",
+        "longestFlight": "Longest flight"
+      },
+      "issue": {
+        "speed_scale": "Speed scale is off",
+        "sparse_logging": "Fixes too far apart",
+        "channel_switches": "Altitude switched between sensors",
+        "unreliable_gps": "GPS position unreliable",
+        "no_barometer": "No barometer",
+        "long_gap": "Long gap",
+        "dropped_fixes": "Too many dropped fixes",
+        "gps_glitches": "GPS glitches"
+      }
+    },
+    "issues": {
+      "title": "What we found",
+      "none": "Nothing to report: no gap, no glitch, no sensor trouble."
     }
   },
   "phasesTab": {
@@ -610,41 +724,90 @@
       "legend": "Each leg is shaded along its length by leading-point opportunity. GAP prices a lead by the square of the distance still to fly to ESS, so the fill is greenest right off the start and fades to nothing by ESS. The greener the stretch, the more a push there earns."
     }
   },
-  "sameDay": {
+  "compare": {
+    "title": "Compare this flight",
+    "intro": "Pick flights from any source below. They all land in one replay, with 3D, charts and stats.",
     "unknownSite": "Unknown",
-    "notIgc": "{name}: not an .igc file.",
-    "tooLarge": "{name}: must be under 3 MB.",
-    "readFailed": "We couldn't read {name}.",
-    "externalIgc": "External IGC",
-    "addedOne": "Added {name} to the comparison.",
-    "addedMany": "Added {count} tracks to the comparison.",
-    "loading": "Looking for other flights...",
-    "loadError": "An error occurred while fetching same-day flights.",
+    "unknownPilot": "Unknown pilot",
+    "loading": "Looking for flights...",
     "loadFailedTitle": "Failed to load flights",
-    "compareExternal": "Compare an external IGC",
-    "externalHint": "Add one or more pilots' tracks. Used for this comparison only, never stored.",
-    "removeExternal": "Remove {name}",
+    "loadError": "Something went wrong while fetching these flights. Try again in a moment.",
     "clear": "Clear",
+    "clearSelection": "Clear selection",
+    "selectAll": "Select all {count}",
+    "compare": "Compare",
     "compareCount": "Compare {count, plural, one {# flight} other {# flights}}",
+    "remove": "Remove {name}",
+    "selectForComparison": "Select {name} for comparison",
+    "viewFlight": "Open flight",
+    "tandem": "Tandem",
+    "sources": {
+      "label": "Compare with",
+      "day": "Same day",
+      "mine": "My flights here",
+      "file": "IGC file"
+    },
     "noSite": {
       "title": "No takeoff site identified",
-      "description": "This flight doesn't have a recognized takeoff site, so we can't find other flights from the same location. You can still upload an external IGC to compare against it."
+      "description": "This flight has no recognised takeoff site, so we can't find other flights from the same place. You can still compare it with an IGC file."
     },
-    "empty": {
-      "title": "No other flights found",
-      "description": "You were the only one to fly from <strong>{site}</strong> or any nearby launch on <strong>{date}</strong>. You can still upload an external IGC to compare against this flight."
+    "day": {
+      "subtitle": "Public pilots who launched from {site} or a nearby launch on {date}.",
+      "emptyTitle": "Nobody else flew here that day",
+      "emptyDescription": "You were the only one to fly from <strong>{site}</strong> or any nearby launch on <strong>{date}</strong>.",
+      "useFile": "Compare with an IGC file"
     },
-    "subtitle": "{site} · {date}",
-    "title": "Pilots flying the same day",
-    "clearSelection": "Clear selection",
-    "selectAll": "Select all",
-    "selectionStatus": "{selected} of {total} selected · click to toggle all",
-    "selectForComparison": "Select {name} for comparison",
-    "flightFallback": "flight",
-    "unknownPilot": "Unknown Pilot",
-    "tandem": "Tandem",
-    "trackTag": "track {letter}",
-    "viewFlight": "View flight"
+    "mine": {
+      "subtitle": "Your flights from {site} and nearby launches, any date.",
+      "emptyTitle": "Your only flight from here",
+      "emptyDescription": "You have no other flight from {site} or a nearby launch yet. Next time you fly here, you can compare the two.",
+      "sortLabel": "Sort",
+      "sort": {
+        "recent": "Recent",
+        "distance": "Distance",
+        "duration": "Duration"
+      },
+      "sameDay": "Same day",
+      "select": "Select your flight of {date} for comparison",
+      "truncated": "Showing your {count} most recent flights from here."
+    },
+    "file": {
+      "drop": "Drop IGC files here or tap to choose",
+      "dropHint": "One or more tracks, from any date. Up to 3 MB each.",
+      "reading": "Reading tracks...",
+      "privacy": "Used for this comparison only. The files are never stored and never added to anyone's logbook.",
+      "notIgc": "{name}: not an .igc file.",
+      "tooLarge": "{name}: must be under 3 MB.",
+      "readFailed": "We couldn't read {name}.",
+      "externalIgc": "External IGC",
+      "addedOne": "Added {name} to the comparison.",
+      "addedMany": "Added {count} tracks to the comparison."
+    },
+    "panel": {
+      "title": "Your comparison",
+      "description": "The flights you picked, the replay timing and the Compare button.",
+      "self": "This flight",
+      "empty": "Nothing picked yet. Choose flights from the same day, your own flights from this takeoff, or an IGC file.",
+      "sameDay": "Same day",
+      "own": "My flight",
+      "ownSameDay": "My flight, same day",
+      "file": "IGC file",
+      "fileOn": "IGC file · {date}",
+      "unavailable": "{count, plural, one {# picked flight could not be loaded.} other {# picked flights could not be loaded.}}",
+      "dropUnavailable": "Remove"
+    },
+    "timing": {
+      "label": "Replay timing",
+      "clock": "Time of day",
+      "takeoff": "Same start",
+      "clockHint": "Everyone flies at their real time of day.",
+      "clockOtherDayHint": "Flights from other days are replayed on this flight's day, at their own time of day.",
+      "takeoffHint": "Every flight takes off when you did, like a race from launch."
+    },
+    "tray": {
+      "selected": "{count, plural, one {# flight picked} other {# flights picked}}",
+      "review": "Review your comparison"
+    }
   },
   "tracePreview": {
     "overview": "Flight track overview",

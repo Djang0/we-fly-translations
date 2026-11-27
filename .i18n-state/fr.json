@@ -19340,6 +19340,11 @@
       "tr": "7014babad0fef500",
       "by": "ai"
     },
+    "home.footer.community.talks": {
+      "src": "b50d48e81a9e8acf",
+      "tr": "bf2e25c06a49d1ef",
+      "by": "human"
+    },
     "home.footer.community.title": {
       "src": "bb501d7877eb7ddb",
       "tr": "07cc69527b392f72",
@@ -21174,6 +21179,11 @@
       "src": "69824d3b0e70ca6a",
       "tr": "7014babad0fef500",
       "by": "ai"
+    },
+    "nav.help.talks": {
+      "src": "b50d48e81a9e8acf",
+      "tr": "bf2e25c06a49d1ef",
+      "by": "human"
     },
     "nav.help.whatsNew": {
       "src": "135e912e89054ffa",
@@ -30929,6 +30939,186 @@
       "src": "d151346fe7eea3c6",
       "tr": "dfc0c15480ad6d58",
       "by": "ai"
+    },
+    "talks.index.empty": {
+      "src": "dcf3f5db4b8db565",
+      "tr": "6f261e9400bc7af0",
+      "by": "human"
+    },
+    "talks.index.eyebrow": {
+      "src": "b50d48e81a9e8acf",
+      "tr": "bf2e25c06a49d1ef",
+      "by": "human"
+    },
+    "talks.index.openTalk": {
+      "src": "4b33adc4f5850712",
+      "tr": "6d6ccaaed05bf98f",
+      "by": "human"
+    },
+    "talks.index.subtitle": {
+      "src": "3aeb117245b3acad",
+      "tr": "1274823383a275ea",
+      "by": "human"
+    },
+    "talks.index.title": {
+      "src": "b2d9326e40f0912c",
+      "tr": "432f05c024dd73d9",
+      "by": "human"
+    },
+    "talks.items.larocheAiles.links.aip": {
+      "src": "32424a856b04080b",
+      "tr": "30abcedb1ab236be",
+      "by": "human"
+    },
+    "talks.items.larocheAiles.links.aipSup": {
+      "src": "b4d863d7db66faad",
+      "tr": "35503f10eaebb0e2",
+      "by": "human"
+    },
+    "talks.items.larocheAiles.links.lfaGolf": {
+      "src": "608f8cc6d8636594",
+      "tr": "8029b5cfa75aab7a",
+      "by": "human"
+    },
+    "talks.items.larocheAiles.links.openair": {
+      "src": "01e2c281c2e02cb6",
+      "tr": "27db4c9c65f46d2c",
+      "by": "human"
+    },
+    "talks.items.larocheAiles.summary": {
+      "src": "af445188c5b91e2c",
+      "tr": "929f8fb31ffde2b7",
+      "by": "human"
+    },
+    "talks.items.larocheAiles.title": {
+      "src": "a2044b3f1c46ee3d",
+      "tr": "c1c6fffbe1dd0bc2",
+      "by": "human"
+    },
+    "talks.items.larocheAiles.venue": {
+      "src": "2952bdd3744b7c2f",
+      "tr": "2952bdd3744b7c2f",
+      "by": "human"
+    },
+    "talks.items.larocheAiles.videos.corimontTakeoffs": {
+      "src": "d42a5e401d07a0bc",
+      "tr": "b01aba04e43166f1",
+      "by": "human"
+    },
+    "talks.meta.description": {
+      "src": "f83dcfc1d26b8fdd",
+      "tr": "a80748510b1fabc6",
+      "by": "human"
+    },
+    "talks.meta.ogTitle": {
+      "src": "981550ab0be43082",
+      "tr": "9cb6522e4c6be7f5",
+      "by": "human"
+    },
+    "talks.meta.title": {
+      "src": "b50d48e81a9e8acf",
+      "tr": "bf2e25c06a49d1ef",
+      "by": "human"
+    },
+    "talks.talk.backToTalks": {
+      "src": "c9ab7b8fbee7013d",
+      "tr": "6215044aee88f806",
+      "by": "human"
+    },
+    "talks.talk.ctaBody": {
+      "src": "9b272de8d67a2302",
+      "tr": "ab4c3194ccd2c136",
+      "by": "human"
+    },
+    "talks.talk.ctaPlanner": {
+      "src": "75032dc3f14b5020",
+      "tr": "7a8d90d6fd031960",
+      "by": "human"
+    },
+    "talks.talk.ctaRegister": {
+      "src": "bc72f7e822047161",
+      "tr": "6aa1337011fd4f55",
+      "by": "human"
+    },
+    "talks.talk.ctaSignedIn": {
+      "src": "fb6b50de993c3bac",
+      "tr": "a88c3607fe44c17a",
+      "by": "human"
+    },
+    "talks.talk.ctaTitle": {
+      "src": "a6a9908acca5ba70",
+      "tr": "c5c9a89d72600a19",
+      "by": "human"
+    },
+    "talks.talk.download": {
+      "src": "d6eafe8235910042",
+      "tr": "cdaaab442d264a76",
+      "by": "human"
+    },
+    "talks.talk.givenIn": {
+      "src": "7a3ad1bd564f32b7",
+      "tr": "d647995eca2707aa",
+      "by": "human"
+    },
+    "talks.talk.links": {
+      "src": "44cf6ffe1e9a7442",
+      "tr": "98550b67110709bd",
+      "by": "human"
+    },
+    "talks.talk.openSite": {
+      "src": "a520b0400645a303",
+      "tr": "2f8a99ad356dc1ed",
+      "by": "human"
+    },
+    "talks.talk.openSlides": {
+      "src": "2af67ebc72b00615",
+      "tr": "f6f03d998387cb39",
+      "by": "human"
+    },
+    "talks.talk.replay": {
+      "src": "c8dae6371b33b8d6",
+      "tr": "c8dae6371b33b8d6",
+      "by": "human"
+    },
+    "talks.talk.replayComingSoon": {
+      "src": "7bea008f474d7c53",
+      "tr": "4ea776eef4c836ee",
+      "by": "human"
+    },
+    "talks.talk.replayTitle": {
+      "src": "5f3d21b17e6a27c8",
+      "tr": "22896d2f01a9adc1",
+      "by": "human"
+    },
+    "talks.talk.slides": {
+      "src": "a0ffe3818444d97b",
+      "tr": "a0ffe3818444d97b",
+      "by": "human"
+    },
+    "talks.talk.slidesBody": {
+      "src": "eac186b69a1bd24f",
+      "tr": "a518b6c8e95555f3",
+      "by": "human"
+    },
+    "talks.talk.takeoffs": {
+      "src": "1ca50a6c0290597e",
+      "tr": "5d47f2b3ec23fe07",
+      "by": "human"
+    },
+    "talks.talk.takeoffsBody": {
+      "src": "f3a8b30f2191b510",
+      "tr": "bd58da15ff61b639",
+      "by": "human"
+    },
+    "talks.talk.videos": {
+      "src": "c9a9639463c21952",
+      "tr": "b7c5258e03c58e39",
+      "by": "human"
+    },
+    "talks.talk.watchOnYoutube": {
+      "src": "818cd7480430ffb4",
+      "tr": "b361507cbd8a5368",
+      "by": "human"
     },
     "tasks.airspaceLabels.danger": {
       "src": "8412c07002430421",

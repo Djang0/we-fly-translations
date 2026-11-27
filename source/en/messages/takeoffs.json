@@ -238,7 +238,7 @@
       "engineGpu": "Computed live on your graphics card.",
       "engineCpu": "Computed on your processor at lower detail, because this browser has no WebGPU.",
       "disclaimer": "A physics simulation of a steady wind in moderately stable air, over 50 m terrain. It leaves out sun heating, thermals, trees and changing weather. Use it to understand a site, never to decide whether to fly.",
-      "controlsHint": "Drag to turn the view, scroll or pinch to zoom.",
+      "controlsHint": "Drag to turn the view, right-drag or two fingers to move it, scroll or pinch to zoom.",
       "legend": {
         "flow": "Airflow",
         "lift": "Rising air",
@@ -260,13 +260,25 @@
       "sectorChip": "Site sector · {compass} {degrees}°",
       "liveChip": "Live · {compass} {degrees}°",
       "howToReadTitle": "How to read the lines",
+      "area": {
+        "label": "Area",
+        "standard": "Standard",
+        "wide": "Wide",
+        "widest": "Widest",
+        "diameter": "{distance} across",
+        "hint": "A wider area shows more of the valley and prints a bigger piece of terrain. The simulation keeps the same number of cells, so its detail gets coarser."
+      },
+      "fullscreen": "Full screen",
+      "exitFullscreen": "Exit full screen",
       "print": {
         "title": "3D print this terrain",
-        "hint": "The relief above as a solid with a flat base, without the airflow.",
-        "hintExaggerated": "The relief above as a solid with a flat base, heights ×{factor} like the preview, without the airflow.",
+        "hint": "The relief above as a solid with a flat base, without the airflow. N, E, S and W are raised on its side, with a triangle above the N for north, and the takeoff's name, orientation and coordinates are engraved underneath.",
+        "hintExaggerated": "The relief above as a solid with a flat base, heights ×{factor} like the preview, without the airflow. N, E, S and W are raised on its side, with a triangle above the N for north, and the takeoff's name, orientation and coordinates are engraved underneath.",
         "download": "Download STL",
         "sizeLabel": "Print diameter",
-        "size": "{mm} mm"
+        "size": "{mm} mm",
+        "labelOrientation": "Orientation {orientation}",
+        "labelRange": "{start}–{end}°"
       }
     },
     "header": {

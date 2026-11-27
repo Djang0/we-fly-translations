@@ -185,7 +185,7 @@
     "replays": {
       "title": "Shared replays",
       "loadFailed": "Failed to load shared replays.",
-      "empty": "No shared replays yet. Share one from a flight's 3D Replay or Same day tab.",
+      "empty": "No shared replays yet. Share one from a flight's 3D Replay or Compare tab.",
       "flightReplay": "3D replay",
       "sameDayReplay": "Same-day replay · {count, plural, one {# pilot} other {# pilots}}",
       "rowAria": "{label} on {date} from {takeoff}",

@@ -36,7 +36,22 @@
     "openComparison": "Open these pilots in the full comparison",
     "loadingTerrain": "Loading terrain…",
     "legend": "Legend",
-    "controlsHint": "Drag to rotate · right-drag to pan · scroll to zoom"
+    "controlsTitle": "Move the view",
+    "controlsShow": "Show how to move the view",
+    "controlsHide": "Hide these tips",
+    "gestures": {
+      "drag": "Drag",
+      "rightDrag": "Right-drag or Ctrl/Shift + drag",
+      "scroll": "Scroll",
+      "oneFinger": "One finger",
+      "twoFingerDrag": "Two fingers",
+      "pinch": "Pinch"
+    },
+    "actions": {
+      "rotate": "Rotate",
+      "pan": "Move the map",
+      "zoom": "Zoom"
+    }
   },
   "telemetry": {
     "alt": "Alt",
@@ -172,7 +187,7 @@
     }
   },
   "share": {
-    "tracksExcluded": "{count, plural, one {# track isn't} other {# tracks aren't}} included. Uploaded IGCs and private pilots stay out of shared links.",
+    "tracksExcluded": "{count, plural, one {# track isn't} other {# tracks aren't}} included. Uploaded IGCs, flights moved onto another clock (other days, or Same start) and private pilots stay out of shared links.",
     "linkCopied": "Replay link copied",
     "linkCopiedPost": "Replay link copied! Click share to post it.",
     "failed": "Failed to share replay",
@@ -212,7 +227,9 @@
     "rotate": "Rotate your phone for a better view",
     "toggleState": "{label} {state}",
     "on": "on",
-    "off": "off"
+    "off": "off",
+    "noWebgl": "Your browser cannot show 3D views (WebGL is off or unavailable).",
+    "closeView": "Close"
   },
   "shared": {
     "loading": {

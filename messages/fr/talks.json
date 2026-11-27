@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Présentations",
+    "description": "Soirées club et présentations où des pilotes explorent leurs sites avec We-Fly : slides, replays et les décos montrés à l'écran.",
+    "ogTitle": "Présentations · We-Fly"
+  },
+  "index": {
+    "eyebrow": "Présentations",
+    "title": "Présentations et soirées club",
+    "subtitle": "Slides, replays et liens des soirées où We-Fly était sur grand écran.",
+    "openTalk": "Voir la présentation",
+    "empty": "Pas encore de présentation."
+  },
+  "talk": {
+    "backToTalks": "Toutes les présentations",
+    "givenIn": "Présentée en {language}",
+    "replay": "Replay",
+    "replayComingSoon": "L'enregistrement sera en ligne ici d'ici quelques jours.",
+    "replayTitle": "Enregistrement de la présentation",
+    "slides": "Slides",
+    "slidesBody": "La présentation complète, telle que projetée le soir même. Passe d'un slide à l'autre avec les flèches du clavier.",
+    "openSlides": "Ouvrir les slides",
+    "takeoffs": "Les décos",
+    "takeoffsBody": "Chaque fiche site montre ses vols, ses meilleures journées, sa plage de vent et les cross partis de là.",
+    "openSite": "Fiche du site",
+    "videos": "Vidéos",
+    "watchOnYoutube": "Voir sur YouTube",
+    "ctaTitle": "Prépare ton prochain cross depuis ces sites",
+    "ctaBody": "Charge tes vols, découvre comment chaque déco fonctionne vraiment et trace ta route autour des espaces aériens avant de monter au déco. Gratuit pour tous les pilotes.",
+    "ctaRegister": "Créer mon carnet de vol gratuit",
+    "ctaPlanner": "Essayer le planificateur XC",
+    "ctaSignedIn": "Ouvrir le planificateur XC",
+    "links": "Liens utiles",
+    "download": "Télécharger"
+  },
+  "items": {
+    "larocheAiles": {
+      "title": "Les sites de Laroch'ailes",
+      "venue": "Club Aéroloisirs",
+      "summary": "Quatre décos dans la vallée de l'Ourthe autour de La Roche-en-Ardenne : Marcourt Est, Marcourt Sud, Maboge et Corimont. Plages de vent, espaces aériens et LFA Golf, vols records, atterros et les pièges à connaître avant d'y voler.",
+      "videos": {
+        "corimontTakeoffs": "Corimont : des décos rock'n'roll"
+      },
+      "links": {
+        "aip": "AIP Belgique et Luxembourg",
+        "aipSup": "Suppléments AIP (SUP)",
+        "lfaGolf": "Statut des LFA Golf",
+        "openair": "Fichier OpenAir de la démo"
+      }
+    }
+  }
+}

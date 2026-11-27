@@ -131,7 +131,10 @@
     "hideAirspeed": "Hide airspeed",
     "showAirspeed": "Show airspeed",
     "resetZoom": "Reset zoom",
-    "dragToZoom": "Drag to zoom"
+    "dragToZoom": "Drag to zoom",
+    "gpsUnreliable": "GPS unreliable",
+    "gpsUnreliableTooltip": "GPS unreliable here: not counted for max speed",
+    "waitingForTrack": "The speed chart appears once the full track has loaded."
   },
   "speedMap": {
     "showPickerAria": "Show speed layer picker",
